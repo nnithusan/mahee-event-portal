@@ -1,0 +1,71 @@
+/* ==========================================================
+   Mahee - Grand typography (shared by customer, vendor,
+   admin and login pages). Fonts only: no colours or layout.
+   Display : Cormorant Garamond  (headings, big numbers)
+   Caps    : Cinzel              (eyebrows, menu, labels)
+   Body    : Jost                (paragraphs, forms, tables)
+   The "Mahee" logo wordmark keeps its own font on purpose.
+   ========================================================== */
+:root {
+    --font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    --font-caps:    'Cinzel', 'Playfair Display', serif;
+    --font-body:    'Jost', 'Inter', system-ui, sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 1.02rem;
+    letter-spacing: .01em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3, h4, h5, h6, .display-font {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: .005em;
+    line-height: 1.12;
+}
+h1 { font-size: clamp(2.3rem, 4.2vw, 3.4rem); }
+h2 { font-size: clamp(1.95rem, 3.3vw, 2.75rem); }
+h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+h4 { font-size: 1.6rem; }
+h5 { font-size: 1.38rem; }
+h6 { font-size: 1.18rem; }
+.lead { font-size: 1.15rem; font-weight: 400; }
+
+/* ---------- Small caps labels ---------- */
+.eyebrow {
+    font-family: var(--font-caps);
+    font-weight: 600;
+    letter-spacing: .28em;
+}
+.badge { font-family: var(--font-body); letter-spacing: .04em; font-weight: 600; }
+
+/* ---------- Public navbar ---------- */
+.navbar-nav .nav-link {
+    font-family: var(--font-caps);
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+.mh-menu .dropdown-item { font-family: var(--font-body); letter-spacing: .02em; }
+
+/* ---------- Buttons ---------- */
+.btn { font-family: var(--font-body); font-weight: 500; letter-spacing: .03em; }
+.btn-brand { font-weight: 600; letter-spacing: .07em; }
+.btn-lg { font-size: 1.05rem; }
+
+/* ---------- Forms & tables (kept very readable) ---------- */
+.form-label { font-weight: 500; letter-spacing: .02em; }
+.form-control, .form-select { font-family: var(--font-body); }
+.table thead th, .table th {
+    font-family: var(--font-body);
+    font-weight: 600;
+    letter-spacing: .05em;
+}
+
+/* ---------- Vendor / admin sidebars ---------- */
+.vendor-nav a, .admin-nav a { font-family: var(--font-body); letter-spacing: .03em; }

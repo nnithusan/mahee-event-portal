@@ -1,0 +1,5 @@
+config/db.php
+config/mail_config.php
+*.log
+.DS_Store
+Thumbs.db
